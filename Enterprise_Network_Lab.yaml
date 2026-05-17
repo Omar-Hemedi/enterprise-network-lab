@@ -1,0 +1,1525 @@
+annotations:
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#FF0000'
+    rotation: 0
+    text_bold: false
+    text_content: IP ADDRESSING SCHEME
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1560.0
+    y1: -200.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1520.0
+    y1: -160.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: Subnet
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1400.0
+    y1: -160.0
+    z_index: 1
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 4
+    type: line
+    x1: -1680.0
+    y1: -120.0
+    x2: -1280.0
+    y2: -120.0
+    z_index: 2
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1440.0
+    y1: -160.0
+    x2: -1440.0
+    y2: 280.0
+    z_index: 3
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1280.0
+    y1: -160.0
+    x2: -1280.0
+    y2: 280.0
+    z_index: 3
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1560.0
+    y1: -160.0
+    x2: -1560.0
+    y2: 280.0
+    z_index: 3
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#005CFF'
+    rotation: 0
+    text_bold: false
+    text_content: Guest
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1520.0
+    y1: -80.0
+    z_index: 1
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1680.0
+    y1: -40.0
+    x2: -1280.0
+    y2: -40.0
+    z_index: 4
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1680.0
+    y1: 40.0
+    x2: -1280.0
+    y2: 40.0
+    z_index: 5
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1680.0
+    y1: -160.0
+    x2: -1680.0
+    y2: 280.0
+    z_index: 3
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN ID
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1640.0
+    y1: -160.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#005CFF'
+    rotation: 0
+    text_bold: false
+    text_content: '100'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1640.0
+    y1: -80.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FF3D'
+    rotation: 0
+    text_bold: false
+    text_content: IT-Infra
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1520.0
+    y1: 0.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FF3D'
+    rotation: 0
+    text_bold: false
+    text_content: '101'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1640.0
+    y1: 0.0
+    z_index: 1
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1680.0
+    y1: 120.0
+    x2: -1280.0
+    y2: 120.0
+    z_index: 5
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 3
+    type: line
+    x1: -1680.0
+    y1: -160.0
+    x2: -1280.0
+    y2: -160.0
+    z_index: 4
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1680.0
+    y1: 200.0
+    x2: -1280.0
+    y2: 200.0
+    z_index: 5
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FFF5'
+    rotation: 0
+    text_bold: false
+    text_content: '102'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1640.0
+    y1: 80.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CCFF00'
+    rotation: 0
+    text_bold: false
+    text_content: '103'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1640.0
+    y1: 160.0
+    z_index: 1
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: -1680.0
+    y1: 280.0
+    x2: -1280.0
+    y2: 280.0
+    z_index: 5
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#D600FF'
+    rotation: 0
+    text_bold: false
+    text_content: '104'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1640.0
+    y1: 240.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FFF5'
+    rotation: 0
+    text_bold: false
+    text_content: HR
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1520.0
+    y1: 80.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CCFF00'
+    rotation: 0
+    text_bold: false
+    text_content: Sales
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1520.0
+    y1: 160.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#D600FF'
+    rotation: 0
+    text_bold: false
+    text_content: Finance
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1520.0
+    y1: 240.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#005CFF'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.0.0/24
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1440.0
+    y1: -80.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FF3D'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.1.0/26
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1440.0
+    y1: 0.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FFF5'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.1.64/26
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1440.0
+    y1: 80.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CCFF00'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.1.128/26
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1440.0
+    y1: 160.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#D600FF'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.1.192/27
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1440.0
+    y1: 240.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 21
+    text_bold: false
+    text_content: 192.168.1.224/30
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 37.81470200697372
+    y1: -175.24115878645682
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 21
+    text_bold: false
+    text_content: '.225'
+    text_font: monospace
+    text_italic: false
+    text_size: 9
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 160.71942928650873
+    y1: -115.56699502918671
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 21
+    text_bold: false
+    text_content: '.226'
+    text_font: monospace
+    text_italic: false
+    text_size: 9
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 40.71942938782649
+    y1: -155.56699805394348
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 315
+    text_bold: false
+    text_content: 192.168.1.228/30
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 24.2987157658389
+    y1: 47.72840806090727
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 318
+    text_bold: false
+    text_content: '.229'
+    text_font: monospace
+    text_italic: false
+    text_size: 9
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 159.59043798076056
+    y1: -32.31442053429984
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 318
+    text_bold: false
+    text_content: '.230'
+    text_font: monospace
+    text_italic: false
+    text_size: 9
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -0.40956482157259444
+    y1: 87.68558054711933
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.1.232/30
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -120.0
+    y1: 0.0
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 0
+    text_bold: false
+    text_content: '.233'
+    text_font: monospace
+    text_italic: false
+    text_size: 9
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 0.0
+    y1: -80.0
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#CD2525'
+    rotation: 0
+    text_bold: false
+    text_content: '.234'
+    text_font: monospace
+    text_italic: false
+    text_size: 9
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 0.0
+    y1: 40.0
+    z_index: 6
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#005CFFFF'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -480.0
+    y1: 380.0
+    x2: 80.0
+    y2: 60.0
+    z_index: 7
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#D600FFFF'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -680.0
+    y1: 140.0
+    x2: 80.0
+    y2: 60.0
+    z_index: 7
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#CCFF00FF'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -680.0
+    y1: 300.0
+    x2: 80.0
+    y2: 60.0
+    z_index: 7
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#00FFF5FF'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -280.0
+    y1: 380.0
+    x2: 80.0
+    y2: 60.0
+    z_index: 7
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#00FF3DFF'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -560.0
+    y1: -140.0
+    x2: 80.0
+    y2: 60.0
+    z_index: 7
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -40.0
+    y1: -20.0
+    x2: 40.0
+    y2: 20.0
+    z_index: 8
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#00FF3D'
+    rotation: 0
+    text_bold: false
+    text_content: 'DNS-SVR: 192.168.1.10/26 Gateway: 192.168.1.62'
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -1200.0
+    y1: -160.0
+    z_index: 9
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: Primary ISP
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: 440
+    y: -80
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 4480 bytes\n\
+          !\n! Last configuration change at 15:21:23 UTC Sun May 17 2026\n!\nversion\
+          \ 17.16\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nservice password-encryption\n!\nhostname Core-Router\n\
+          !\nboot-start-marker\nboot-end-marker\n!\n!\nno logging console\nno aaa\
+          \ new-model\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain lookup\n\
+          ip domain name omar.local\nip cef\nlogin block-for 60 attempts 3 within\
+          \ 60\nlogin on-success log\nno ipv6 cef\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n\
+          crypto pki trustpoint TP-self-signed-131184641\n enrollment selfsigned\n\
+          \ subject-name cn=IOS-Self-Signed-Certificate-131184641\n revocation-check\
+          \ none\n rsakeypair TP-self-signed-131184641\n hash sha512\n!\n!\ncrypto\
+          \ pki certificate chain TP-self-signed-131184641\n certificate self-signed\
+          \ 01\n  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030\n\
+          \  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274\n\
+          \  69666963 6174652D 31333131 38343634 31301E17 0D323630 35303131 30333030\n\
+          \  385A170D 33363034 33303130 33303038 5A303031 2E302C06 03550403 0C25494F\n\
+          \  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834\n\
+          \  36343130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02\n\
+          \  82010100 D5D975AF 5E45F0C9 3903E63F 0C7F56F7 9A8B5BAE 318191DD 906134E0\n\
+          \  66800F0B 5C70335A 675C290E 44D577BA F53F1D50 9007DCD0 C4058E98 40C2D70E\n\
+          \  3FDAD075 841E80F9 47A031DA 19FF023B 1B7855D9 28045698 5B7348CA 4A1762A2\n\
+          \  D99A3989 0855B3D8 B067B04B D08DDAED F939BB3A 25F00E46 26303591 731CE9F9\n\
+          \  800220DA DEF06E77 E5C2E8A5 1F7BA003 E56A92D7 DA400E5B 17E79FD0 C6E911E7\n\
+          \  C7480BEF E6A4D059 4E84AB9A F312461A 37C9259D 4C5A3E4D CEED51F4 46B51759\n\
+          \  3D0D566D A4E36418 094A1EAC 8265060C B2A08DF8 6376F69F FBA2A195 B6F686AC\n\
+          \  58066375 10176E48 B258AB78 3DFEBD28 79AE909E 82369186 4869B5CE 95DD2917\n\
+          \  95FECD5D 02030100 01A35330 51301D06 03551D0E 04160414 A2CC7ADC 4061DA5D\n\
+          \  5CD6D154 AAA1DB16 B3720641 301F0603 551D2304 18301680 14A2CC7A DC4061DA\n\
+          \  5D5CD6D1 54AAA1DB 16B37206 41300F06 03551D13 0101FF04 05300301 01FF300D\n\
+          \  06092A86 4886F70D 01010D05 00038201 01006196 A6DCD6A8 2D2891D6 31C39F04\n\
+          \  25AD1913 C1F7A8BF 91F716F6 B00FA696 0F9FBF0C DC018121 5BF810D4 D0FE2BDF\n\
+          \  CB67755C DEBDFAF2 481D442B F44ED1E4 2B0055E9 A384475B C0A480D8 6A390429\n\
+          \  E1D3E554 2009CA7C 81AA432E 32888439 BC9B428F 74298CA9 E17453D5 5DC3E576\n\
+          \  1499C183 748E6A5E DEA1DC8B C556EA85 8D7E2666 E719F650 1C4FD391 7CAA116A\n\
+          \  92C7EC44 31A93F27 B15919C2 8ED4B6FD 8F10F0F4 C6E3A09E B0587A2D 8AA64507\n\
+          \  6E006104 365B10F0 DE7D38BC 1ACFE444 5F06BFAC 5A745FC8 D4B73549 AB17D5F9\n\
+          \  6EA90B85 2AF6893C E8DB2BCA 72E73360 EEA71D6B D797864A C57E68CE C3914CF0\n\
+          \  D6410E93 827195C6 1FFC0FA2 6301AFF1 856D\n  \tquit\n!\n!\nmemory free\
+          \ low-watermark processor 79983\n!\n!\nspanning-tree mode rapid-pvst\n!\n\
+          enable secret 9 $9$oChcT1QOI3wCmU$AgRhmVhnY6UeXasyVqSTZM6VuC50Sb7BXHSjYkvKv.M\n\
+          !\nusername omar secret 9 $9$Dmc.8OLstuGhsk$h5xVdO5.aZrTGqeLED9AhadUgCRrFAQ.KTVjfDSuSyg\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface\
+          \ Loopback0\n ip address 192.168.1.237 255.255.255.255\n!\ninterface Ethernet0/0\n\
+          \ description Link to Primary-ISP\n ip address dhcp\n ip nat outside\n!\n\
+          interface Ethernet0/1\n description Link to Backup-ISP\n ip address dhcp\n\
+          !\ninterface Ethernet0/2\n description Link to DSW1\n ip address 192.168.1.225\
+          \ 255.255.255.252\n ip nat inside\n ip access-group DENY_GUEST_DNS_SVR in\n\
+          \ ip ospf network point-to-point\n ip ospf 1 area 0\n!\ninterface Ethernet0/3\n\
+          \ description Link to DSW2\n ip address 192.168.1.229 255.255.255.252\n\
+          \ ip nat inside\n ip access-group DENY_GUEST_DNS_SVR in\n ip ospf network\
+          \ point-to-point\n ip ospf 1 area 0\n!\nrouter ospf 1\n passive-interface\
+          \ Loopback0\n default-information originate\n!\nip forward-protocol nd\n\
+          ip forward-protocol udp\n!\n!\nip http server\nip http secure-server\nip\
+          \ nat inside source list 1 interface Ethernet0/0 overload\nip ssh bulk-mode\
+          \ 131072\n!\nip access-list extended DENY_GUEST_DNS_SVR\n 10 permit udp\
+          \ 192.168.0.0 0.0.0.255 host 192.168.1.10 eq bootps\n 20 permit udp 192.168.0.0\
+          \ 0.0.0.255 host 192.168.1.10 eq bootpc\n 30 deny ip 192.168.0.0 0.0.0.255\
+          \ host 192.168.1.10\n 40 permit ip any any\nno logging btrace\nip access-list\
+          \ standard 1\n 10 permit 192.168.0.0 0.0.0.255\n 20 permit 192.168.1.0 0.0.0.255\n\
+          !\n!\n!\ncontrol-plane\n!\n!\nbanner motd ^Cotd#Unauthorized Access is Prohibited#\n\
+          \nUnauthorized Access is Prohibited '^C\n!\nline con 0\n exec-timeout 0\
+          \ 0\n password 7 10610418171F17060900157B7C\n logging synchronous\n login\n\
+          line aux 0\nline vty 0 4\n exec-timeout 0 0\n login local\n transport input\
+          \ ssh\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: Core-Router
+    node_definition: iol-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: 200
+    y: -80
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 5538 bytes\n\
+          !\n! Last configuration change at 15:23:36 UTC Sun May 17 2026\n!\nversion\
+          \ 17.16\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nservice password-encryption\n!\nhostname DSW1\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\n!\n!\n!\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\nip audit notify log\nip audit po max-events 100\n\
+          no ip domain lookup\nip domain name omar.local\nip cef\nlogin block-for\
+          \ 60 attempts 3 within 60\nlogin on-success log\nno ipv6 cef\n!\n!\n!\n\
+          !\n!\n!\n!\n!\ncrypto pki trustpoint TP-self-signed-131184642\n enrollment\
+          \ selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-131184642\n revocation-check\
+          \ none\n rsakeypair TP-self-signed-131184642\n hash sha512\n!\n!\ncrypto\
+          \ pki certificate chain TP-self-signed-131184642\n certificate self-signed\
+          \ 01\n  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030\n\
+          \  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274\n\
+          \  69666963 6174652D 31333131 38343634 32301E17 0D323630 35303131 30323934\n\
+          \  375A170D 33363034 33303130 32393437 5A303031 2E302C06 03550403 0C25494F\n\
+          \  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834\n\
+          \  36343230 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02\n\
+          \  82010100 A4652FCF E5E48D0F 4FED1C67 81AF7226 EC654DBA C52D9D85 068ADC2D\n\
+          \  C019DAE2 DCB7BBD1 ECED8236 21FEAB1E 4BC865FF BA881481 5710E9D9 5C5F3866\n\
+          \  8618D20E 5928A092 F1012AC4 F09333D0 558B0626 E702AAB3 23164611 1173A79B\n\
+          \  B04352B7 D414236F 19242786 51B12672 5F49B79C 4950E5B6 B59E8483 A58BA64C\n\
+          \  4314B2CA 0AB5F3B8 D5B2CAE8 37079A71 CAADB932 33825BAD 6F55E348 A87E6807\n\
+          \  F2F6DD0D BC7FD248 B469CB1A D8DC6041 CB6BB63E 4847036C 3EE97791 D6DF8B78\n\
+          \  A93EDB3F 1E48DCA0 01C52964 8294DE00 7D39AA13 3B3094A4 F1C4F830 B669AA29\n\
+          \  97DF97D2 44A75599 4DDAD58B 835030B9 FC90CC6A 8FB70CD6 F5744E4E C7C9298D\n\
+          \  038C8AD9 02030100 01A35330 51301D06 03551D0E 04160414 0FAFE482 B2367563\n\
+          \  4FDDB377 31D7FC19 309E3A39 301F0603 551D2304 18301680 140FAFE4 82B23675\n\
+          \  634FDDB3 7731D7FC 19309E3A 39300F06 03551D13 0101FF04 05300301 01FF300D\n\
+          \  06092A86 4886F70D 01010D05 00038201 01001276 66C2C7CB D7EF6E6B 2A8540BA\n\
+          \  52A9E94B B45B3ACB 1A943A36 ADA060A6 4DBC3932 D077824B 35821DF2 A4C48DCF\n\
+          \  D9B78239 B1F90B84 497040CC 750006DC 55FBEFB7 85B3F7FB 262C3A7B 6DAC2736\n\
+          \  30104D88 923C441B 657088C0 EA4613E8 C84145CF 8C789AA2 CC9EE899 45F4FAA0\n\
+          \  536FBE20 4F9089AE E8BDF841 0185A413 2662D9E3 2ECEFCF4 F6D2FD7E E995A901\n\
+          \  D0B26FFB 0C9E2968 19CA8C39 C9D4B426 BA4274C9 ED9164C5 00797147 D43A56A4\n\
+          \  870801CE B6C60349 51B66527 00F97767 FA7B9902 5378FE92 ADBB8448 11480226\n\
+          \  03F2CA49 94D74C42 FE7F970E C8AEDB1A 1BFDCD3B 0CD2A9B7 4C9FAC1D C3401A44\n\
+          \  805EA801 5780DFA2 64F71278 756FBBA2 8A03\n  \tquit\n!\n!\nmemory free\
+          \ low-watermark processor 79497\n!\n!\nspanning-tree mode rapid-pvst\nspanning-tree\
+          \ extend system-id\nenable secret 9 $9$WKTfnD.8CbXykk$z2QgBXdnT3opYituMSMaelGucy7kIwxt8shDY.owwJk\n\
+          !\nusername omar secret 9 $9$57yoZG7H78BHIk$mIH9vsyF85c07v1JrrTsDII5Dtu1p1z9DxK2lXSeNJk\n\
+          !\nvlan internal allocation policy ascending\n!\n!\n!\n!\n!\ninterface Loopback0\n\
+          \ ip address 192.168.1.238 255.255.255.255\n!\ninterface Port-channel1\n\
+          \ no switchport\n ip address 192.168.1.233 255.255.255.252\n ip ospf network\
+          \ point-to-point\n ip ospf 1 area 0\n!\ninterface Ethernet0/0\n description\
+          \ Link to Core-Router\n no switchport\n ip address 192.168.1.226 255.255.255.252\n\
+          \ ip ospf network point-to-point\n ip ospf 1 area 0\n!\ninterface Ethernet0/1\n\
+          \ description Link to DSW2\n no switchport\n no ip address\n channel-group\
+          \ 1 mode desirable\n!\ninterface Ethernet0/2\n description Link to DSW2\n\
+          \ no switchport\n no ip address\n channel-group 1 mode desirable\n!\ninterface\
+          \ Ethernet0/3\n description Trunk Link to ASW1\n switchport trunk encapsulation\
+          \ dot1q\n switchport trunk native vlan 105\n switchport trunk allowed vlan\
+          \ 100-105\n switchport mode trunk\n switchport nonegotiate\n!\ninterface\
+          \ Ethernet1/0\n description Trunk Link to ASW2\n switchport trunk encapsulation\
+          \ dot1q\n switchport trunk native vlan 105\n switchport trunk allowed vlan\
+          \ 100-105\n switchport mode trunk\n switchport nonegotiate\n!\ninterface\
+          \ Ethernet1/1\n shutdown\n!\ninterface Ethernet1/2\n shutdown\n!\ninterface\
+          \ Ethernet1/3\n shutdown\n!\ninterface Vlan100\n description Gateway to\
+          \ VLAN 100\n ip address 192.168.0.1 255.255.255.0\n ip helper-address 192.168.1.10\n\
+          \ standby version 2\n standby 2 ip 192.168.0.254\n!\ninterface Vlan101\n\
+          \ description Gateway to VLAN 101\n ip address 192.168.1.1 255.255.255.192\n\
+          \ standby version 2\n standby 1 ip 192.168.1.62\n standby 1 priority 105\n\
+          \ standby 1 preempt\n!\ninterface Vlan102\n description Gateway to VLAN\
+          \ 102\n ip address 192.168.1.65 255.255.255.192\n standby version 2\n standby\
+          \ 3 ip 192.168.1.126\n!\ninterface Vlan103\n description Gateway to VLAN\
+          \ 103\n ip address 192.168.1.129 255.255.255.192\n standby version 2\n standby\
+          \ 4 ip 192.168.1.190\n!\ninterface Vlan104\n description Gateway to VLAN\
+          \ 104\n ip address 192.168.1.193 255.255.255.224\n standby version 2\n standby\
+          \ 5 ip 192.168.1.222\n!\nrouter ospf 1\n passive-interface Loopback0\n network\
+          \ 192.168.0.1 0.0.0.0 area 0\n network 192.168.1.1 0.0.0.0 area 0\n network\
+          \ 192.168.1.65 0.0.0.0 area 0\n network 192.168.1.129 0.0.0.0 area 0\n network\
+          \ 192.168.1.193 0.0.0.0 area 0\n!\nip forward-protocol nd\nip forward-protocol\
+          \ udp\n!\n!\nip http server\nip http secure-server\nip ssh bulk-mode 131072\n\
+          !\nno logging btrace\n!\n!\n!\ncontrol-plane\n!\n!\nbanner motd ^CUnauthorized\
+          \ Access is Prohibited^C\n!\nline con 0\n exec-timeout 0 0\n password 7\
+          \ 013C0B05490303022448715941\n logging synchronous\n login\nline aux 0\n\
+          line vty 0 4\n exec-timeout 0 0\n login local\n transport input ssh\n!\n\
+          !\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: DSW1
+    node_definition: ioll2-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: Ethernet1/0
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: Ethernet1/1
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: Ethernet1/2
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: Ethernet1/3
+        mac_address: null
+        type: physical
+        slot: 7
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 5598 bytes\n\
+          !\n! Last configuration change at 15:23:51 UTC Sun May 17 2026\n!\nversion\
+          \ 17.16\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nservice password-encryption\n!\nhostname DSW2\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\n!\n!\n!\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\nip audit notify log\nip audit po max-events 100\n\
+          no ip domain lookup\nip domain name omar.local\nip cef\nlogin block-for\
+          \ 60 attempts 3 within 60\nlogin on-success log\nno ipv6 cef\n!\n!\n!\n\
+          !\n!\n!\n!\n!\ncrypto pki trustpoint TP-self-signed-131184643\n enrollment\
+          \ selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-131184643\n revocation-check\
+          \ none\n rsakeypair TP-self-signed-131184643\n hash sha512\n!\n!\ncrypto\
+          \ pki certificate chain TP-self-signed-131184643\n certificate self-signed\
+          \ 01\n  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030\n\
+          \  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274\n\
+          \  69666963 6174652D 31333131 38343634 33301E17 0D323630 35303131 30333033\n\
+          \  375A170D 33363034 33303130 33303337 5A303031 2E302C06 03550403 0C25494F\n\
+          \  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834\n\
+          \  36343330 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02\n\
+          \  82010100 B83C4ED7 593589CA 474F4093 F4910AA0 B0D00F66 BC475888 7BCCA279\n\
+          \  DC80303B C78EBB20 D4E3E73A 37EEA5FD 3B72683C 268F68ED D0AF6A89 1D429CE5\n\
+          \  7D5F52F6 F8E1CDBF A0166E57 F118E1EC 7BBFCC28 98A4A8FA 4D79D37D 42687489\n\
+          \  9CA0AFCB 69EF1C08 BC32EA46 E3885AF5 A312B41F BA5C537E 234A97A5 F2C12F10\n\
+          \  97F20EAB 120657DC FFD93498 17335265 D8C6F3CE F8BEB013 DE21B15F 81AB74FA\n\
+          \  D02A28A5 3C167CEA 2B0FF396 43A3B75D 5DD03E5E B1DCB558 5A9EF702 BDC6367F\n\
+          \  831F82EC 018B9CC7 67CE9811 255A8872 9ADC547F C8CC297D 6FC02AC0 9D5CF6D2\n\
+          \  EE8BB62B C3260887 8CFE034E EDE0F8A2 905EC5FB F02CD561 6DCD4EEC 0693A29E\n\
+          \  F384EBBB 02030100 01A35330 51301D06 03551D0E 04160414 379F1DEB BFC3403D\n\
+          \  807F9BE8 00204739 692A1043 301F0603 551D2304 18301680 14379F1D EBBFC340\n\
+          \  3D807F9B E8002047 39692A10 43300F06 03551D13 0101FF04 05300301 01FF300D\n\
+          \  06092A86 4886F70D 01010D05 00038201 010019D2 2F725331 3B5E1CB2 DA57043A\n\
+          \  A56A942E AFECBBEE E6832DEB 9E522137 063032BB 32932AC6 FE0893C1 3642A636\n\
+          \  AFDB8E48 805F964A 72460084 13E781BC 78FB424A 5D5D32C3 AD66C86C 3CAA9706\n\
+          \  93C2D904 BE111374 1CA94932 F1CCAE3B 67F5EE70 8DB29292 4565937E FE701EDF\n\
+          \  A5FACB96 DD918FAA 7F613570 B255A1DD 2200FE4F 153B1BFC 74893A7B 26733826\n\
+          \  D1F2C9F5 9C6642B7 9F7B8962 745F833F 54EB8F16 E02F5276 F31DC480 18D667F1\n\
+          \  02B9F643 A858B74E 9B343CD8 B3BAB56F 8541CD44 8BD2B740 C6C87F37 BFC10477\n\
+          \  1E142AE5 938EE582 5D7A452C A27EA3DB E788CCC7 DC5E4F04 95384319 EE10D5D3\n\
+          \  516F0179 6B9B436E 9ECD3CD5 3E6719B3 C6BD\n  \tquit\n!\n!\nmemory free\
+          \ low-watermark processor 79497\n!\n!\nspanning-tree mode rapid-pvst\nspanning-tree\
+          \ extend system-id\nenable secret 9 $9$p8VVO1Yw.hApiE$5cWh863vGxrXAkUev0/npBC7ycy3J89wL.0OvYmATv2\n\
+          !\nusername omar secret 9 $9$shYt3jeJj3JpR.$.irnjOCDkQzp141crTSw.kTuYGXoe.JPHQoFiNZf9RQ\n\
+          !\nvlan internal allocation policy ascending\n!\n!\n!\n!\n!\ninterface Loopback0\n\
+          \ ip address 192.168.1.239 255.255.255.255\n!\ninterface Port-channel1\n\
+          \ no switchport\n ip address 192.168.1.234 255.255.255.252\n ip ospf network\
+          \ point-to-point\n ip ospf 1 area 0\n!\ninterface Ethernet0/0\n description\
+          \ Link to Core-Router\n no switchport\n ip address 192.168.1.230 255.255.255.252\n\
+          \ ip ospf network point-to-point\n ip ospf 1 area 0\n!\ninterface Ethernet0/1\n\
+          \ description Link to DSW1\n no switchport\n no ip address\n channel-group\
+          \ 1 mode desirable\n!\ninterface Ethernet0/2\n description Link to DSW1\n\
+          \ no switchport\n no ip address\n channel-group 1 mode desirable\n!\ninterface\
+          \ Ethernet0/3\n description Trunk Link to ASW2\n switchport trunk encapsulation\
+          \ dot1q\n switchport trunk native vlan 105\n switchport trunk allowed vlan\
+          \ 100-105\n switchport mode trunk\n switchport nonegotiate\n!\ninterface\
+          \ Ethernet1/0\n description Trunk Link to ASW1\n switchport trunk encapsulation\
+          \ dot1q\n switchport trunk native vlan 105\n switchport trunk allowed vlan\
+          \ 100-105\n switchport mode trunk\n switchport nonegotiate\n!\ninterface\
+          \ Ethernet1/1\n shutdown\n!\ninterface Ethernet1/2\n shutdown\n!\ninterface\
+          \ Ethernet1/3\n shutdown\n!\ninterface Vlan100\n ip address 192.168.0.2\
+          \ 255.255.255.0\n ip helper-address 192.168.1.10\n standby version 2\n standby\
+          \ 2 ip 192.168.0.254\n standby 2 priority 105\n standby 2 preempt\n!\ninterface\
+          \ Vlan101\n ip address 192.168.1.2 255.255.255.192\n standby version 2\n\
+          \ standby 1 ip 192.168.1.62\n!\ninterface Vlan102\n ip address 192.168.1.66\
+          \ 255.255.255.192\n ip helper-address 192.168.1.10\n standby version 2\n\
+          \ standby 3 ip 192.168.1.126\n standby 3 priority 105\n standby 3 preempt\n\
+          !\ninterface Vlan103\n ip address 192.168.1.130 255.255.255.192\n ip helper-address\
+          \ 192.168.1.10\n standby version 2\n standby 4 ip 192.168.1.190\n standby\
+          \ 4 priority 105\n standby 4 preempt\n!\ninterface Vlan104\n ip address\
+          \ 192.168.1.194 255.255.255.224\n ip helper-address 192.168.1.10\n standby\
+          \ version 2\n standby 5 ip 192.168.1.222\n standby 5 priority 105\n standby\
+          \ 5 preempt\n!\nrouter ospf 1\n passive-interface Loopback0\n network 192.168.0.2\
+          \ 0.0.0.0 area 0\n network 192.168.1.2 0.0.0.0 area 0\n network 192.168.1.66\
+          \ 0.0.0.0 area 0\n network 192.168.1.130 0.0.0.0 area 0\n network 192.168.1.194\
+          \ 0.0.0.0 area 0\n!\nip forward-protocol nd\nip forward-protocol udp\n!\n\
+          !\nip http server\nip http secure-server\nip ssh bulk-mode 131072\n!\nno\
+          \ logging btrace\n!\n!\n!\ncontrol-plane\n!\n!\nbanner motd ^CUnauthorized\
+          \ Access is Prohibited^C\n!\nline con 0\n exec-timeout 0 0\n password 7\
+          \ 013C0B05490303022448715941\n logging synchronous\n login\nline aux 0\n\
+          line vty 0 4\n exec-timeout 0 0\n login local\n transport input ssh\n!\n\
+          !\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: DSW2
+    node_definition: ioll2-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: 120
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: Ethernet1/0
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: Ethernet1/1
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: Ethernet1/2
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: Ethernet1/3
+        mac_address: null
+        type: physical
+        slot: 7
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 4608 bytes\n\
+          !\n! Last configuration change at 15:24:07 UTC Sun May 17 2026\n!\nversion\
+          \ 17.16\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nservice password-encryption\n!\nhostname ASW1\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\n!\n!\n!\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\nip dhcp snooping vlan 100,102-104\nno ip dhcp\
+          \ snooping information option\nip dhcp snooping\nip audit notify log\nip\
+          \ audit po max-events 100\nno ip domain lookup\nip domain name omar.local\n\
+          ip cef\nlogin block-for 60 attempts 3 within 60\nlogin on-success log\n\
+          no ipv6 cef\n!\n!\n!\n!\n!\n!\n!\n!\ncrypto pki trustpoint TP-self-signed-131184644\n\
+          \ enrollment selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-131184644\n\
+          \ revocation-check none\n rsakeypair TP-self-signed-131184644\n hash sha512\n\
+          !\n!\ncrypto pki certificate chain TP-self-signed-131184644\n certificate\
+          \ self-signed 01\n  3082032E 30820216 A0030201 02020101 300D0609 2A864886\
+          \ F70D0101 0D050030\n  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967\
+          \ 6E65642D 43657274\n  69666963 6174652D 31333131 38343634 34301E17 0D323630\
+          \ 35303131 30333030\n  315A170D 33363034 33303130 33303031 5A303031 2E302C06\
+          \ 03550403 0C25494F\n  532D5365 6C662D53 69676E65 642D4365 72746966 69636174\
+          \ 652D3133 31313834\n  36343430 82012230 0D06092A 864886F7 0D010101 05000382\
+          \ 010F0030 82010A02\n  82010100 B6397229 59E3A0FF 7C422201 B14EEC09 305AFA45\
+          \ 366880BE 320CB33C\n  F93BE3C1 3457DD78 1CB458CA 1879CE77 6DA152CB 645D7769\
+          \ B01BF82C A8994F33\n  799FB931 C733D377 1267FBD9 D5A5CC13 819B804E 179D55D0\
+          \ 4F8AEF4F 3421C2D3\n  260D614D 6F20B9F8 E1DD4C2F 11A6DD98 7261AF56 16EEAD45\
+          \ 5498CECB ADF48958\n  5074E6EF CC797256 82D457D5 D129227E E503CC79 4AC299D9\
+          \ 37DD4500 F2724AE2\n  4649AD08 AD67CC44 C099CD3C 28637513 26053CAF 3BBE5278\
+          \ F5A8F513 F1544350\n  EA44F23C 63EB8AF6 25723E64 4644EB46 5D9BE544 A530378A\
+          \ F86F6F35 1D8C6B1A\n  DAC9C60C AD3C4080 C6A5788F 160948D6 0F644FBA 71EAB170\
+          \ D86B6B9C 7745D157\n  5077C78D 02030100 01A35330 51301D06 03551D0E 04160414\
+          \ 2163144C FE28763B\n  2A2C0CF6 D3630F86 75971A56 301F0603 551D2304 18301680\
+          \ 14216314 4CFE2876\n  3B2A2C0C F6D3630F 8675971A 56300F06 03551D13 0101FF04\
+          \ 05300301 01FF300D\n  06092A86 4886F70D 01010D05 00038201 01002642 449D78B8\
+          \ 832A0AD8 70986C28\n  08F539F0 60751AEE 58C7B841 E929BE3A 55770FA9 EA368F5D\
+          \ 21670274 0EFCA566\n  AEC29CB8 5AB4CA3A EB391AD9 150D0800 F9DBAD8F 94D707DE\
+          \ A39EA29B EFC82581\n  4A68EE75 53A2CC7B 2BD9C2BB 455A8B3B D4E7DE3A 6D3A7220\
+          \ 748D6D80 A59304A5\n  19451C69 BBC0EA1B 177D5074 199AAE0A 584484C2 E9E3FBB8\
+          \ 39F18567 CC193CED\n  993BB79C 1489103A 07D14FE1 A55CF785 847E9ED6 197D33E1\
+          \ 6B4823FB EA6F0DC6\n  19B3C25F A8D62FF3 7132C4B6 52DFA265 78F425AD E6A99E86\
+          \ 5A266EE9 5BCD982E\n  EE2ACE9A 0B3D9F4C F4D2AAF0 B9037701 FE65775E AE53232F\
+          \ B1CF8CDD FC9B8C94\n  891640AE 2F6FD1CF 24C701F6 268A9E82 304A\n  \tquit\n\
+          !\n!\nmemory free low-watermark processor 79497\n!\n!\nspanning-tree mode\
+          \ rapid-pvst\nspanning-tree extend system-id\nenable secret 9 $9$gLUp2C2lAnapwU$nUXSDoSFZHOSRJ3bTnaZFP39em2XRUj0PbOTP3Kdnmw\n\
+          !\nusername omar secret 9 $9$Y5nOkA2sFGe5YE$i8rPmQ2oqepbJklgeGCyu42DvVDYR9kUYG8wQ7W0P1A\n\
+          !\nvlan internal allocation policy ascending\n!\n!\n!\n!\n!\ninterface Ethernet0/0\n\
+          \ description Trunk Link to DSW1\n switchport trunk encapsulation dot1q\n\
+          \ switchport trunk native vlan 105\n switchport trunk allowed vlan 100-105\n\
+          \ switchport mode trunk\n switchport nonegotiate\n!\ninterface Ethernet0/1\n\
+          \ description Trunk Link to DSW2\n switchport trunk encapsulation dot1q\n\
+          \ switchport trunk native vlan 105\n switchport trunk allowed vlan 100-105\n\
+          \ switchport mode trunk\n switchport nonegotiate\n!\ninterface Ethernet0/2\n\
+          \ description Access Link to VLAN 101\n switchport access vlan 101\n switchport\
+          \ mode access\n switchport nonegotiate\n switchport port-security maximum\
+          \ 3\n switchport port-security mac-address sticky\n switchport port-security\
+          \ mac-address sticky 000c.29ab.01a9\n switchport port-security mac-address\
+          \ sticky 0050.56c0.0002\n switchport port-security\n spanning-tree portfast\n\
+          \ spanning-tree bpduguard enable\n ip dhcp snooping trust\n!\ninterface\
+          \ Ethernet0/3\n shutdown\n!\ninterface Ethernet1/0\n shutdown\n!\ninterface\
+          \ Ethernet1/1\n shutdown\n!\ninterface Ethernet1/2\n shutdown\n!\ninterface\
+          \ Ethernet1/3\n shutdown\n!\ninterface Vlan101\n ip address 192.168.1.3\
+          \ 255.255.255.192\n!\nip forward-protocol nd\nip forward-protocol udp\n\
+          !\n!\nip http server\nip http secure-server\nip ssh bulk-mode 131072\n!\n\
+          no logging btrace\n!\n!\n!\ncontrol-plane\n!\n!\nbanner motd ^CUnauthorized\
+          \ Access is Prohibited^C\n!\nline con 0\n exec-timeout 0 0\n password 7\
+          \ 05240B0E33444B041C01284253\n logging synchronous\n login\nline aux 0\n\
+          line vty 0 4\n exec-timeout 0 0\n login local\n transport input ssh\n!\n\
+          !\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: ASW1
+    node_definition: ioll2-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -320
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: Ethernet1/0
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: Ethernet1/1
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: Ethernet1/2
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: Ethernet1/3
+        mac_address: null
+        type: physical
+        slot: 7
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 5532 bytes\n\
+          !\n! Last configuration change at 15:24:20 UTC Sun May 17 2026\n!\nversion\
+          \ 17.16\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nservice password-encryption\n!\nhostname ASW2\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\n!\n!\n!\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\nip audit notify log\nip audit po max-events 100\n\
+          no ip domain lookup\nip domain name omar.local\nip cef\nlogin block-for\
+          \ 60 attempts 3 within 60\nlogin on-success log\nno ipv6 cef\n!\n!\n!\n\
+          !\n!\n!\n!\n!\ncrypto pki trustpoint TP-self-signed-131184645\n enrollment\
+          \ selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-131184645\n revocation-check\
+          \ none\n rsakeypair TP-self-signed-131184645\n hash sha512\n!\n!\ncrypto\
+          \ pki certificate chain TP-self-signed-131184645\n certificate self-signed\
+          \ 01\n  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030\n\
+          \  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274\n\
+          \  69666963 6174652D 31333131 38343634 35301E17 0D323630 35303131 30333035\n\
+          \  335A170D 33363034 33303130 33303533 5A303031 2E302C06 03550403 0C25494F\n\
+          \  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834\n\
+          \  36343530 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02\n\
+          \  82010100 A3BCAB0B 7B55B3C1 B3149914 BF818BF8 2DA7FB25 DD19BEB3 6AEEE6AF\n\
+          \  E12ACB91 CAA5D7A2 79E593C4 FB66BB9D 2589F883 A88B0126 8F145882 9ECA8B47\n\
+          \  9B5E4368 31BB48AE 026FF131 FDED5C5C 6A2F02EA E50AA6C7 B3E62200 13273736\n\
+          \  A2278492 C905791A B10E18E4 78E07B0E A57D09C8 35591C9C FACDF1AA B30E8557\n\
+          \  F128F282 E96BDE64 B2F80FE9 A8488712 32D3FB39 A30334C6 D7E8AE1B 3D4DDE7A\n\
+          \  9D0FEDB0 CD2972C2 FF26308A C2335F81 6CD1100A 999CB0E8 2D67C337 10FB63EB\n\
+          \  230C11CE 57A6538D 702E9E18 16CC7ECF 9E752F17 30D681C5 A36C2FA4 5D423DFC\n\
+          \  346F2DB7 7EE04B41 470C59EB A4FED778 DF130B28 A5F0210E 82EA3757 092DE0CF\n\
+          \  3B0971E7 02030100 01A35330 51301D06 03551D0E 04160414 F0C51E1D 7FAD1FF1\n\
+          \  7B10F209 F0D50A9C 1D1A14BD 301F0603 551D2304 18301680 14F0C51E 1D7FAD1F\n\
+          \  F17B10F2 09F0D50A 9C1D1A14 BD300F06 03551D13 0101FF04 05300301 01FF300D\n\
+          \  06092A86 4886F70D 01010D05 00038201 01001A6B A585AA4A 54F8C890 932D2614\n\
+          \  6653D8AF A9466815 C0B2BCDF F7882AD8 8F705089 6CDBB1E5 E8EB3992 5EAAE4B0\n\
+          \  F5D8401F 48251C36 FFC9BE94 DE55025B A5B4484E C59BE572 76315FDC 87C37624\n\
+          \  E9451396 F54548AA 4DE40B35 7009D441 AB594B2F 217127F7 676AED42 FEA94555\n\
+          \  3F5085D2 2FAEBF76 65B65DE4 3BCFDD78 0033B8F2 25140EB4 6ED24500 FF570DA8\n\
+          \  C4C0998F D95FE784 8CEEC046 830E4844 CCA684F4 92CBAB72 FBBAE6BA FF2C9305\n\
+          \  37CC1B6E D7CC3381 AAD50A12 3A5E8ED6 59C0731D 02F35FFF 8B895529 2AEE3053\n\
+          \  8C47FA60 65E33623 C2D5018B CB2171BE E9270189 246071B0 3B18D69D 59267169\n\
+          \  B6F9432F A56C9D2A E4CC0E0C 17146207 E123\n  \tquit\n!\n!\nmemory free\
+          \ low-watermark processor 79497\n!\n!\nspanning-tree mode rapid-pvst\nspanning-tree\
+          \ extend system-id\nenable secret 9 $9$pBxHVlCQgIPwfU$zOyHVI29he7xQGWP8hPEqoV/1KlmnRwMl6hOxW77fQE\n\
+          !\nusername omar secret 9 $9$SY8NSNXP9nxrTU$8CNppjqHBr8zXMixvhPmaWFl9O2w/.a4UkvktI7FMAA\n\
+          !\nvlan internal allocation policy ascending\n!\n!\n!\n!\n!\ninterface Ethernet0/0\n\
+          \ description Trunk Link to DSW2\n switchport trunk encapsulation dot1q\n\
+          \ switchport trunk native vlan 105\n switchport trunk allowed vlan 100-105\n\
+          \ switchport mode trunk\n switchport nonegotiate\n!\ninterface Ethernet0/1\n\
+          \ description Trunk Link to DSW1\n switchport trunk encapsulation dot1q\n\
+          \ switchport trunk native vlan 105\n switchport trunk allowed vlan 100-105\n\
+          \ switchport mode trunk\n switchport nonegotiate\n!\ninterface Ethernet0/2\n\
+          \ description Access Link to VLAN 104\n switchport access vlan 104\n switchport\
+          \ mode access\n switchport nonegotiate\n switchport port-security maximum\
+          \ 3\n switchport port-security mac-address sticky\n switchport port-security\
+          \ mac-address sticky 000c.295f.5a70\n switchport port-security mac-address\
+          \ sticky 0050.56c0.0006\n switchport port-security\n spanning-tree portfast\n\
+          \ spanning-tree bpduguard enable\n!\ninterface Ethernet0/3\n description\
+          \ Access Link to VLAN 100\n switchport access vlan 100\n switchport mode\
+          \ access\n switchport nonegotiate\n switchport port-security maximum 3\n\
+          \ switchport port-security mac-address sticky\n switchport port-security\
+          \ mac-address sticky 000c.29ba.b73d\n switchport port-security mac-address\
+          \ sticky 0050.56c0.0003\n switchport port-security\n spanning-tree portfast\n\
+          \ spanning-tree bpduguard enable\n!\ninterface Ethernet1/0\n description\
+          \ Access Link to VLAN 102\n switchport access vlan 102\n switchport mode\
+          \ access\n switchport nonegotiate\n switchport port-security maximum 3\n\
+          \ switchport port-security mac-address sticky\n switchport port-security\
+          \ mac-address sticky 0050.56c0.0004\n switchport port-security\n spanning-tree\
+          \ portfast\n spanning-tree bpduguard enable\n!\ninterface Ethernet1/1\n\
+          \ description Access Link to VLAN 103\n switchport access vlan 103\n switchport\
+          \ mode access\n switchport nonegotiate\n switchport port-security maximum\
+          \ 3\n switchport port-security mac-address sticky\n switchport port-security\
+          \ mac-address sticky 0050.56c0.0005\n switchport port-security\n spanning-tree\
+          \ portfast\n spanning-tree bpduguard enable\n!\ninterface Ethernet1/2\n\
+          \ shutdown\n!\ninterface Ethernet1/3\n shutdown\n!\ninterface Vlan101\n\
+          \ ip address 192.168.1.4 255.255.255.192\n!\nip forward-protocol nd\nip\
+          \ forward-protocol udp\n!\n!\nip http server\nip http secure-server\nip\
+          \ ssh bulk-mode 131072\n!\nno logging btrace\n!\n!\n!\ncontrol-plane\n!\n\
+          !\nbanner motd ^CUnauthorized Access is Prohibited^C\n!\nline con 0\n exec-timeout\
+          \ 0 0\n password 7 11261404051A0E01012E147470\n logging synchronous\n login\n\
+          line aux 0\nline vty 0 4\n exec-timeout 0 0\n login local\n transport input\
+          \ ssh\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: ASW2
+    node_definition: ioll2-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -320
+    y: 120
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: Ethernet1/0
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: Ethernet1/1
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: Ethernet1/2
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: Ethernet1/3
+        mac_address: null
+        type: physical
+        slot: 7
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge1
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: To VLAN 101
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -560
+    y: -160
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge3
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: To VLAN 102
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -280
+    y: 360
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge5
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: To VLAN 104
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -680
+    y: 120
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge2
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n9
+    image_definition: null
+    label: To VLAN 100
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -480
+    y: 360
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge4
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n10
+    image_definition: null
+    label: To VLAN 103
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -680
+    y: 280
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+links:
+  - id: l0
+    n1: n0
+    n2: n1
+    i1: i0
+    i2: i1
+    conditioning: {}
+    label: Primary ISP-port<->Core-Router-Ethernet0/0
+  - id: l1
+    n1: n1
+    n2: n2
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: Core-Router-Ethernet0/2<->DSW1-Ethernet0/0
+  - id: l2
+    n1: n1
+    n2: n3
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: Core-Router-Ethernet0/3<->DSW2-Ethernet0/0
+  - id: l3
+    n1: n2
+    n2: n3
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: DSW1-Ethernet0/1<->DSW2-Ethernet0/1
+  - id: l4
+    n1: n2
+    n2: n3
+    i1: i3
+    i2: i3
+    conditioning: {}
+    label: DSW1-Ethernet0/2<->DSW2-Ethernet0/2
+  - id: l5
+    n1: n4
+    n2: n2
+    i1: i1
+    i2: i4
+    conditioning: {}
+    label: ASW1-Ethernet0/0<->DSW1-Ethernet0/3
+  - id: l6
+    n1: n5
+    n2: n3
+    i1: i1
+    i2: i4
+    conditioning: {}
+    label: ASW2-Ethernet0/0<->DSW2-Ethernet0/3
+  - id: l7
+    n1: n4
+    n2: n3
+    i1: i2
+    i2: i5
+    conditioning: {}
+    label: ASW1-Ethernet0/1<->DSW2-Ethernet1/0
+  - id: l8
+    n1: n5
+    n2: n2
+    i1: i2
+    i2: i5
+    conditioning: {}
+    label: ASW2-Ethernet0/1<->DSW1-Ethernet1/0
+  - id: l9
+    n1: n5
+    n2: n8
+    i1: i3
+    i2: i0
+    conditioning: {}
+    label: ASW2-Ethernet0/2<->To VLAN 104-port
+  - id: l10
+    n1: n5
+    n2: n9
+    i1: i4
+    i2: i0
+    conditioning: {}
+    label: ASW2-Ethernet0/3<->To VLAN 103-port
+  - id: l11
+    n1: n5
+    n2: n7
+    i1: i5
+    i2: i0
+    conditioning: {}
+    label: ASW2-Ethernet1/0<->To VLAN 102-port
+  - id: l12
+    n1: n4
+    n2: n6
+    i1: i3
+    i2: i0
+    conditioning: {}
+    label: ASW1-Ethernet0/2<->To VLAN 101-port
+  - id: l13
+    n1: n5
+    n2: n10
+    i1: i6
+    i2: i0
+    conditioning: {}
+    label: ASW2-Ethernet1/1<->To VLAN 103-port
+lab:
+  description: ''
+  notes: ''
+  title: Enterprise Network Lab
+  version: 0.3.0

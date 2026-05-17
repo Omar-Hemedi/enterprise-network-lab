@@ -1,0 +1,195 @@
+! Device: Core-Router
+! Extracted from Enterprise_Network_Lab.yaml
+!============================================================
+
+Building configuration...
+
+Current configuration : 4480 bytes
+!
+! Last configuration change at 15:21:23 UTC Sun May 17 2026
+!
+version 17.16
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service password-encryption
+!
+hostname Core-Router
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no logging console
+no aaa new-model
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+no ip domain lookup
+ip domain name omar.local
+ip cef
+login block-for 60 attempts 3 within 60
+login on-success log
+no ipv6 cef
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+crypto pki trustpoint TP-self-signed-131184641
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-131184641
+ revocation-check none
+ rsakeypair TP-self-signed-131184641
+ hash sha512
+!
+!
+crypto pki certificate chain TP-self-signed-131184641
+ certificate self-signed 01
+  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030
+  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274
+  69666963 6174652D 31333131 38343634 31301E17 0D323630 35303131 30333030
+  385A170D 33363034 33303130 33303038 5A303031 2E302C06 03550403 0C25494F
+  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834
+  36343130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02
+  82010100 D5D975AF 5E45F0C9 3903E63F 0C7F56F7 9A8B5BAE 318191DD 906134E0
+  66800F0B 5C70335A 675C290E 44D577BA F53F1D50 9007DCD0 C4058E98 40C2D70E
+  3FDAD075 841E80F9 47A031DA 19FF023B 1B7855D9 28045698 5B7348CA 4A1762A2
+  D99A3989 0855B3D8 B067B04B D08DDAED F939BB3A 25F00E46 26303591 731CE9F9
+  800220DA DEF06E77 E5C2E8A5 1F7BA003 E56A92D7 DA400E5B 17E79FD0 C6E911E7
+  C7480BEF E6A4D059 4E84AB9A F312461A 37C9259D 4C5A3E4D CEED51F4 46B51759
+  3D0D566D A4E36418 094A1EAC 8265060C B2A08DF8 6376F69F FBA2A195 B6F686AC
+  58066375 10176E48 B258AB78 3DFEBD28 79AE909E 82369186 4869B5CE 95DD2917
+  95FECD5D 02030100 01A35330 51301D06 03551D0E 04160414 A2CC7ADC 4061DA5D
+  5CD6D154 AAA1DB16 B3720641 301F0603 551D2304 18301680 14A2CC7A DC4061DA
+  5D5CD6D1 54AAA1DB 16B37206 41300F06 03551D13 0101FF04 05300301 01FF300D
+  06092A86 4886F70D 01010D05 00038201 01006196 A6DCD6A8 2D2891D6 31C39F04
+  25AD1913 C1F7A8BF 91F716F6 B00FA696 0F9FBF0C DC018121 5BF810D4 D0FE2BDF
+  CB67755C DEBDFAF2 481D442B F44ED1E4 2B0055E9 A384475B C0A480D8 6A390429
+  E1D3E554 2009CA7C 81AA432E 32888439 BC9B428F 74298CA9 E17453D5 5DC3E576
+  1499C183 748E6A5E DEA1DC8B C556EA85 8D7E2666 E719F650 1C4FD391 7CAA116A
+  92C7EC44 31A93F27 B15919C2 8ED4B6FD 8F10F0F4 C6E3A09E B0587A2D 8AA64507
+  6E006104 365B10F0 DE7D38BC 1ACFE444 5F06BFAC 5A745FC8 D4B73549 AB17D5F9
+  6EA90B85 2AF6893C E8DB2BCA 72E73360 EEA71D6B D797864A C57E68CE C3914CF0
+  D6410E93 827195C6 1FFC0FA2 6301AFF1 856D
+  	quit
+!
+!
+memory free low-watermark processor 79983
+!
+!
+spanning-tree mode rapid-pvst
+!
+enable secret 9 $9$oChcT1QOI3wCmU$AgRhmVhnY6UeXasyVqSTZM6VuC50Sb7BXHSjYkvKv.M
+!
+username omar secret 9 $9$Dmc.8OLstuGhsk$h5xVdO5.aZrTGqeLED9AhadUgCRrFAQ.KTVjfDSuSyg
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 192.168.1.237 255.255.255.255
+!
+interface Ethernet0/0
+ description Link to Primary-ISP
+ ip address dhcp
+ ip nat outside
+!
+interface Ethernet0/1
+ description Link to Backup-ISP
+ ip address dhcp
+!
+interface Ethernet0/2
+ description Link to DSW1
+ ip address 192.168.1.225 255.255.255.252
+ ip nat inside
+ ip access-group DENY_GUEST_DNS_SVR in
+ ip ospf network point-to-point
+ ip ospf 1 area 0
+!
+interface Ethernet0/3
+ description Link to DSW2
+ ip address 192.168.1.229 255.255.255.252
+ ip nat inside
+ ip access-group DENY_GUEST_DNS_SVR in
+ ip ospf network point-to-point
+ ip ospf 1 area 0
+!
+router ospf 1
+ passive-interface Loopback0
+ default-information originate
+!
+ip forward-protocol nd
+ip forward-protocol udp
+!
+!
+ip http server
+ip http secure-server
+ip nat inside source list 1 interface Ethernet0/0 overload
+ip ssh bulk-mode 131072
+!
+ip access-list extended DENY_GUEST_DNS_SVR
+ 10 permit udp 192.168.0.0 0.0.0.255 host 192.168.1.10 eq bootps
+ 20 permit udp 192.168.0.0 0.0.0.255 host 192.168.1.10 eq bootpc
+ 30 deny ip 192.168.0.0 0.0.0.255 host 192.168.1.10
+ 40 permit ip any any
+no logging btrace
+ip access-list standard 1
+ 10 permit 192.168.0.0 0.0.0.255
+ 20 permit 192.168.1.0 0.0.0.255
+!
+!
+!
+control-plane
+!
+!
+banner motd ^Cotd#Unauthorized Access is Prohibited#
+
+Unauthorized Access is Prohibited '^C
+!
+line con 0
+ exec-timeout 0 0
+ password 7 10610418171F17060900157B7C
+ logging synchronous
+ login
+line aux 0
+line vty 0 4
+ exec-timeout 0 0
+ login local
+ transport input ssh
+!
+!
+!
+!
+end

@@ -1,0 +1,187 @@
+! Device: ASW1
+! Extracted from Enterprise_Network_Lab.yaml
+!============================================================
+
+Building configuration...
+
+Current configuration : 4608 bytes
+!
+! Last configuration change at 15:24:07 UTC Sun May 17 2026
+!
+version 17.16
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service password-encryption
+!
+hostname ASW1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no logging console
+no aaa new-model
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip dhcp snooping vlan 100,102-104
+no ip dhcp snooping information option
+ip dhcp snooping
+ip audit notify log
+ip audit po max-events 100
+no ip domain lookup
+ip domain name omar.local
+ip cef
+login block-for 60 attempts 3 within 60
+login on-success log
+no ipv6 cef
+!
+!
+!
+!
+!
+!
+!
+!
+crypto pki trustpoint TP-self-signed-131184644
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-131184644
+ revocation-check none
+ rsakeypair TP-self-signed-131184644
+ hash sha512
+!
+!
+crypto pki certificate chain TP-self-signed-131184644
+ certificate self-signed 01
+  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030
+  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274
+  69666963 6174652D 31333131 38343634 34301E17 0D323630 35303131 30333030
+  315A170D 33363034 33303130 33303031 5A303031 2E302C06 03550403 0C25494F
+  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834
+  36343430 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02
+  82010100 B6397229 59E3A0FF 7C422201 B14EEC09 305AFA45 366880BE 320CB33C
+  F93BE3C1 3457DD78 1CB458CA 1879CE77 6DA152CB 645D7769 B01BF82C A8994F33
+  799FB931 C733D377 1267FBD9 D5A5CC13 819B804E 179D55D0 4F8AEF4F 3421C2D3
+  260D614D 6F20B9F8 E1DD4C2F 11A6DD98 7261AF56 16EEAD45 5498CECB ADF48958
+  5074E6EF CC797256 82D457D5 D129227E E503CC79 4AC299D9 37DD4500 F2724AE2
+  4649AD08 AD67CC44 C099CD3C 28637513 26053CAF 3BBE5278 F5A8F513 F1544350
+  EA44F23C 63EB8AF6 25723E64 4644EB46 5D9BE544 A530378A F86F6F35 1D8C6B1A
+  DAC9C60C AD3C4080 C6A5788F 160948D6 0F644FBA 71EAB170 D86B6B9C 7745D157
+  5077C78D 02030100 01A35330 51301D06 03551D0E 04160414 2163144C FE28763B
+  2A2C0CF6 D3630F86 75971A56 301F0603 551D2304 18301680 14216314 4CFE2876
+  3B2A2C0C F6D3630F 8675971A 56300F06 03551D13 0101FF04 05300301 01FF300D
+  06092A86 4886F70D 01010D05 00038201 01002642 449D78B8 832A0AD8 70986C28
+  08F539F0 60751AEE 58C7B841 E929BE3A 55770FA9 EA368F5D 21670274 0EFCA566
+  AEC29CB8 5AB4CA3A EB391AD9 150D0800 F9DBAD8F 94D707DE A39EA29B EFC82581
+  4A68EE75 53A2CC7B 2BD9C2BB 455A8B3B D4E7DE3A 6D3A7220 748D6D80 A59304A5
+  19451C69 BBC0EA1B 177D5074 199AAE0A 584484C2 E9E3FBB8 39F18567 CC193CED
+  993BB79C 1489103A 07D14FE1 A55CF785 847E9ED6 197D33E1 6B4823FB EA6F0DC6
+  19B3C25F A8D62FF3 7132C4B6 52DFA265 78F425AD E6A99E86 5A266EE9 5BCD982E
+  EE2ACE9A 0B3D9F4C F4D2AAF0 B9037701 FE65775E AE53232F B1CF8CDD FC9B8C94
+  891640AE 2F6FD1CF 24C701F6 268A9E82 304A
+  	quit
+!
+!
+memory free low-watermark processor 79497
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+enable secret 9 $9$gLUp2C2lAnapwU$nUXSDoSFZHOSRJ3bTnaZFP39em2XRUj0PbOTP3Kdnmw
+!
+username omar secret 9 $9$Y5nOkA2sFGe5YE$i8rPmQ2oqepbJklgeGCyu42DvVDYR9kUYG8wQ7W0P1A
+!
+vlan internal allocation policy ascending
+!
+!
+!
+!
+!
+interface Ethernet0/0
+ description Trunk Link to DSW1
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 105
+ switchport trunk allowed vlan 100-105
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface Ethernet0/1
+ description Trunk Link to DSW2
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 105
+ switchport trunk allowed vlan 100-105
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface Ethernet0/2
+ description Access Link to VLAN 101
+ switchport access vlan 101
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security maximum 3
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 000c.29ab.01a9
+ switchport port-security mac-address sticky 0050.56c0.0002
+ switchport port-security
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+ ip dhcp snooping trust
+!
+interface Ethernet0/3
+ shutdown
+!
+interface Ethernet1/0
+ shutdown
+!
+interface Ethernet1/1
+ shutdown
+!
+interface Ethernet1/2
+ shutdown
+!
+interface Ethernet1/3
+ shutdown
+!
+interface Vlan101
+ ip address 192.168.1.3 255.255.255.192
+!
+ip forward-protocol nd
+ip forward-protocol udp
+!
+!
+ip http server
+ip http secure-server
+ip ssh bulk-mode 131072
+!
+no logging btrace
+!
+!
+!
+control-plane
+!
+!
+banner motd ^CUnauthorized Access is Prohibited^C
+!
+line con 0
+ exec-timeout 0 0
+ password 7 05240B0E33444B041C01284253
+ logging synchronous
+ login
+line aux 0
+line vty 0 4
+ exec-timeout 0 0
+ login local
+ transport input ssh
+!
+!
+end

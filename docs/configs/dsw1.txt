@@ -1,0 +1,230 @@
+! Device: DSW1
+! Extracted from Enterprise_Network_Lab.yaml
+!============================================================
+
+Building configuration...
+
+Current configuration : 5538 bytes
+!
+! Last configuration change at 15:23:36 UTC Sun May 17 2026
+!
+version 17.16
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service password-encryption
+!
+hostname DSW1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no logging console
+no aaa new-model
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip audit notify log
+ip audit po max-events 100
+no ip domain lookup
+ip domain name omar.local
+ip cef
+login block-for 60 attempts 3 within 60
+login on-success log
+no ipv6 cef
+!
+!
+!
+!
+!
+!
+!
+!
+crypto pki trustpoint TP-self-signed-131184642
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-131184642
+ revocation-check none
+ rsakeypair TP-self-signed-131184642
+ hash sha512
+!
+!
+crypto pki certificate chain TP-self-signed-131184642
+ certificate self-signed 01
+  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030
+  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274
+  69666963 6174652D 31333131 38343634 32301E17 0D323630 35303131 30323934
+  375A170D 33363034 33303130 32393437 5A303031 2E302C06 03550403 0C25494F
+  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3133 31313834
+  36343230 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02
+  82010100 A4652FCF E5E48D0F 4FED1C67 81AF7226 EC654DBA C52D9D85 068ADC2D
+  C019DAE2 DCB7BBD1 ECED8236 21FEAB1E 4BC865FF BA881481 5710E9D9 5C5F3866
+  8618D20E 5928A092 F1012AC4 F09333D0 558B0626 E702AAB3 23164611 1173A79B
+  B04352B7 D414236F 19242786 51B12672 5F49B79C 4950E5B6 B59E8483 A58BA64C
+  4314B2CA 0AB5F3B8 D5B2CAE8 37079A71 CAADB932 33825BAD 6F55E348 A87E6807
+  F2F6DD0D BC7FD248 B469CB1A D8DC6041 CB6BB63E 4847036C 3EE97791 D6DF8B78
+  A93EDB3F 1E48DCA0 01C52964 8294DE00 7D39AA13 3B3094A4 F1C4F830 B669AA29
+  97DF97D2 44A75599 4DDAD58B 835030B9 FC90CC6A 8FB70CD6 F5744E4E C7C9298D
+  038C8AD9 02030100 01A35330 51301D06 03551D0E 04160414 0FAFE482 B2367563
+  4FDDB377 31D7FC19 309E3A39 301F0603 551D2304 18301680 140FAFE4 82B23675
+  634FDDB3 7731D7FC 19309E3A 39300F06 03551D13 0101FF04 05300301 01FF300D
+  06092A86 4886F70D 01010D05 00038201 01001276 66C2C7CB D7EF6E6B 2A8540BA
+  52A9E94B B45B3ACB 1A943A36 ADA060A6 4DBC3932 D077824B 35821DF2 A4C48DCF
+  D9B78239 B1F90B84 497040CC 750006DC 55FBEFB7 85B3F7FB 262C3A7B 6DAC2736
+  30104D88 923C441B 657088C0 EA4613E8 C84145CF 8C789AA2 CC9EE899 45F4FAA0
+  536FBE20 4F9089AE E8BDF841 0185A413 2662D9E3 2ECEFCF4 F6D2FD7E E995A901
+  D0B26FFB 0C9E2968 19CA8C39 C9D4B426 BA4274C9 ED9164C5 00797147 D43A56A4
+  870801CE B6C60349 51B66527 00F97767 FA7B9902 5378FE92 ADBB8448 11480226
+  03F2CA49 94D74C42 FE7F970E C8AEDB1A 1BFDCD3B 0CD2A9B7 4C9FAC1D C3401A44
+  805EA801 5780DFA2 64F71278 756FBBA2 8A03
+  	quit
+!
+!
+memory free low-watermark processor 79497
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+enable secret 9 $9$WKTfnD.8CbXykk$z2QgBXdnT3opYituMSMaelGucy7kIwxt8shDY.owwJk
+!
+username omar secret 9 $9$57yoZG7H78BHIk$mIH9vsyF85c07v1JrrTsDII5Dtu1p1z9DxK2lXSeNJk
+!
+vlan internal allocation policy ascending
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 192.168.1.238 255.255.255.255
+!
+interface Port-channel1
+ no switchport
+ ip address 192.168.1.233 255.255.255.252
+ ip ospf network point-to-point
+ ip ospf 1 area 0
+!
+interface Ethernet0/0
+ description Link to Core-Router
+ no switchport
+ ip address 192.168.1.226 255.255.255.252
+ ip ospf network point-to-point
+ ip ospf 1 area 0
+!
+interface Ethernet0/1
+ description Link to DSW2
+ no switchport
+ no ip address
+ channel-group 1 mode desirable
+!
+interface Ethernet0/2
+ description Link to DSW2
+ no switchport
+ no ip address
+ channel-group 1 mode desirable
+!
+interface Ethernet0/3
+ description Trunk Link to ASW1
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 105
+ switchport trunk allowed vlan 100-105
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface Ethernet1/0
+ description Trunk Link to ASW2
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 105
+ switchport trunk allowed vlan 100-105
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface Ethernet1/1
+ shutdown
+!
+interface Ethernet1/2
+ shutdown
+!
+interface Ethernet1/3
+ shutdown
+!
+interface Vlan100
+ description Gateway to VLAN 100
+ ip address 192.168.0.1 255.255.255.0
+ ip helper-address 192.168.1.10
+ standby version 2
+ standby 2 ip 192.168.0.254
+!
+interface Vlan101
+ description Gateway to VLAN 101
+ ip address 192.168.1.1 255.255.255.192
+ standby version 2
+ standby 1 ip 192.168.1.62
+ standby 1 priority 105
+ standby 1 preempt
+!
+interface Vlan102
+ description Gateway to VLAN 102
+ ip address 192.168.1.65 255.255.255.192
+ standby version 2
+ standby 3 ip 192.168.1.126
+!
+interface Vlan103
+ description Gateway to VLAN 103
+ ip address 192.168.1.129 255.255.255.192
+ standby version 2
+ standby 4 ip 192.168.1.190
+!
+interface Vlan104
+ description Gateway to VLAN 104
+ ip address 192.168.1.193 255.255.255.224
+ standby version 2
+ standby 5 ip 192.168.1.222
+!
+router ospf 1
+ passive-interface Loopback0
+ network 192.168.0.1 0.0.0.0 area 0
+ network 192.168.1.1 0.0.0.0 area 0
+ network 192.168.1.65 0.0.0.0 area 0
+ network 192.168.1.129 0.0.0.0 area 0
+ network 192.168.1.193 0.0.0.0 area 0
+!
+ip forward-protocol nd
+ip forward-protocol udp
+!
+!
+ip http server
+ip http secure-server
+ip ssh bulk-mode 131072
+!
+no logging btrace
+!
+!
+!
+control-plane
+!
+!
+banner motd ^CUnauthorized Access is Prohibited^C
+!
+line con 0
+ exec-timeout 0 0
+ password 7 013C0B05490303022448715941
+ logging synchronous
+ login
+line aux 0
+line vty 0 4
+ exec-timeout 0 0
+ login local
+ transport input ssh
+!
+!
+end
